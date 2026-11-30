@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-11-29T10:51:13",
+  "generated_at": "2026-11-30T12:02:37",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-11-29",
-      "hour": 16,
-      "minute": 0,
-      "title": "Cycle Guillaume Dustan #2",
-      "director": "Guillaume Dustan",
-      "description": "de Guillaume Dustan",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/nouslovenoend2-768x576.jpg",
-      "url": "https://laclefrevival.org/project/cycle-guillaume-dustan-2/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-11-29",
-      "hour": 20,
-      "minute": 0,
-      "title": "Reprise des Écrans Documentaires",
-      "director": "",
-      "description": "En présence des cinéastes (sous réserve)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/IMG_1891-768x384.jpg",
-      "url": "https://laclefrevival.org/project/reprise-des-ecrans-documentaires/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-02",
@@ -166,6 +144,182 @@
       "description": "de Muhammad Hamdy (en sa présence)",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/perfumedwithmint.jpg",
       "url": "https://laclefrevival.org/project/perfumed-with-mint/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-09",
+      "hour": 20,
+      "minute": 30,
+      "title": "Medium Cool",
+      "director": "Haskell Wexler",
+      "description": "d'Haskell Wexler",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/Capture-decran-2026-11-16-a-17.07.08-768x414.jpg",
+      "url": "https://laclefrevival.org/project/medium-cool/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-11",
+      "hour": 18,
+      "minute": 30,
+      "title": "Zapper l’Empire : table-ronde",
+      "director": "",
+      "description": "Bolloré et la Françafrique : colonisation, extraction et médias",
+      "poster": "",
+      "url": "https://laclefrevival.org/project/zapper-lempire-table-ronde/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-11",
+      "hour": 19,
+      "minute": 0,
+      "title": "Liste noire #2",
+      "director": "Louise Hémon (en sa présence) et Émilie Rousset, Marine Atlan (en sa présence)",
+      "description": "de Louise Hémon (en sa présence) et Émilie Rousset, Marine Atlan (en sa présence)",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/dernier-debat-copie.jpg",
+      "url": "https://laclefrevival.org/project/liste-noire-2/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-11",
+      "hour": 19,
+      "minute": 30,
+      "title": "Soirée jeux – Yeast Games",
+      "director": "",
+      "description": "avec Yeast Games, collectif éditeur de jeu indépendant",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/1139018-mod-768x432.jpg",
+      "url": "https://laclefrevival.org/project/soiree-jeux-yeast-games/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-11",
+      "hour": 21,
+      "minute": 0,
+      "title": "Zapper l’Empire : en films",
+      "director": "",
+      "description": "\"Trop c'est trop\" d'Elisé Sawasawa et \"Le Serpent à Bonanjo\" de Max Mbakop et Lilia Kilburn",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/c-le-serpent-a-bonanjo-5-max-mbakop-lilia-kilburn-cinema-nyanga-njangi-1244x700-1-768x432.jpg",
+      "url": "https://laclefrevival.org/project/zapper-lempire-en-films/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-11",
+      "hour": 21,
+      "minute": 0,
+      "title": "Invasion Los Angeles",
+      "director": "John Carpenter",
+      "description": "de John Carpenter",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/InvasionLA1-768x509.jpg",
+      "url": "https://laclefrevival.org/project/invasion-los-angeles/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-12",
+      "hour": 14,
+      "minute": 0,
+      "title": "Niña mamá",
+      "director": "Andrea Testa (en sa présence, en visio)",
+      "description": "d'Andrea Testa (en sa présence, en visio)",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/NM_STILL01-768x436.jpg",
+      "url": "https://laclefrevival.org/project/nina-mama/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-12",
+      "hour": 16,
+      "minute": 0,
+      "title": "Comment l’extrême droite attaque le cinéma",
+      "director": "",
+      "description": "Table ronde",
+      "poster": "",
+      "url": "https://laclefrevival.org/project/comment-lextreme-droite-attaque-le-cinema/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-12",
+      "hour": 18,
+      "minute": 0,
+      "title": "Extrême droite et culture, histoire(s) d’une bataille culturelle",
+      "director": "",
+      "description": "Table-ronde",
+      "poster": "",
+      "url": "https://laclefrevival.org/project/extreme-droite-et-culture-histoires-dune-bataille-culturelle/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-12",
+      "hour": 18,
+      "minute": 0,
+      "title": "Todo documento de civilización + Auspicio",
+      "director": "Tatiana Mazú González, Francis Bouzas",
+      "description": "de Tatiana Mazú González, Francis Bouzas",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/TodoDocumentoDeCivilizacion4-768x432.jpg",
+      "url": "https://laclefrevival.org/project/todo-documento-de-civilizacion-auspicio/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-12",
+      "hour": 21,
+      "minute": 0,
+      "title": "Quand le FN censurait René Vautier pour cacher les tortures de Jean-Marie Le Pen en Algérie",
+      "director": "",
+      "description": "\"A propose de...l'autre détail\" de René Vautier",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/B7261875E9E6477A826EDE4C1EB029DF.jpg",
+      "url": "https://laclefrevival.org/project/quand-le-fn-censurait-rene-vautier-pour-cacher-les-tortures-de-jean-marie-le-pen-en-algerie/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-13",
+      "hour": 14,
+      "minute": 30,
+      "title": "La lutte armée n’est pas un jeu d’enfant",
+      "director": "Nicolas Réglat (en sa présence, ainsi que de la productrice du film)",
+      "description": "de Nicolas Réglat (en sa présence, ainsi que de la productrice du film)",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/1_BRA_00_55_00_04-mod.jpg",
+      "url": "https://laclefrevival.org/project/la-lutte-armee-nest-pas-un-jeu-denfant/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-13",
+      "hour": 15,
+      "minute": 0,
+      "title": "Dark Waters",
+      "director": "Todd Haynes",
+      "description": "de Todd Haynes",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/untitled-768x432.jpg",
+      "url": "https://laclefrevival.org/project/dark-waters/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-13",
+      "hour": 18,
+      "minute": 0,
+      "title": "Présentation de la Coopérative de Ménilmontant",
+      "director": "",
+      "description": "extraits de films et \"Les Coopérateurs de Lorraine\" de Louis Colin et André Dolmaire",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/Capture-decran-2026-11-16-a-09.53.56-mod-768x515.jpg",
+      "url": "https://laclefrevival.org/project/presentation-de-la-cooperative-de-menilmontant/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-13",
+      "hour": 18,
+      "minute": 0,
+      "title": "Ni monopoles, ni Etat(s)",
+      "director": "",
+      "description": "Table-ronde",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/Cinema-sinsurge-1-768x593.jpg",
+      "url": "https://laclefrevival.org/project/ni-monopoles-ni-etats/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-13",
+      "hour": 20,
+      "minute": 30,
+      "title": "Network : Main basse sur la télévision",
+      "director": "Sidney Lumet",
+      "description": "de Sidney Lumet",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/network-banner-768x450.jpg",
+      "url": "https://laclefrevival.org/project/network-main-basse-sur-la-television/"
     }
   ]
 }
