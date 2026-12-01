@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:02:37",
+  "generated_at": "2026-12-01T19:48:05",
   "source": "Sites officiels des cinémas",
   "events": [
     {
@@ -155,6 +155,17 @@
       "description": "d'Haskell Wexler",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/Capture-decran-2026-11-16-a-17.07.08-768x414.jpg",
       "url": "https://laclefrevival.org/project/medium-cool/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-10",
+      "hour": 18,
+      "minute": 0,
+      "title": "Cycle Liste noire #1",
+      "director": "Iris Chassaigne, Louis Séguin, François Robic (en leur présence)",
+      "description": "d'Iris Chassaigne, Louis Séguin, François Robic (en leur présence)",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/1_SWAN_3_00123655-768x577.jpg",
+      "url": "https://laclefrevival.org/project/cycle-liste-noire-1/"
     },
     {
       "cinema_id": "laClef",
