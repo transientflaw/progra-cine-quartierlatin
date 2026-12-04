@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-03T00:53:27",
+  "generated_at": "2026-12-04T03:30:05",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-03",
-      "hour": 20,
-      "minute": 0,
-      "title": "Tripoli / A Tale of Three Cities",
-      "director": "Raed El Rafei (en sa présence virtuelle)",
-      "description": "de Raed El Rafei (en sa présence virtuelle)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/TRIPOLI-1-768x432.jpg",
-      "url": "https://laclefrevival.org/project/tripoli-a-tale-of-three-cities/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-03",
-      "hour": 20,
-      "minute": 0,
-      "title": "Si seulement… #3 : Demain…",
-      "director": "",
-      "description": "des Yeux de l'Ouïe",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/10/Photo_Demain-768x432.jpg",
-      "url": "https://laclefrevival.org/project/si-seulement-3-demain/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-04",
