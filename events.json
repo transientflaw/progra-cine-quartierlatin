@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-04T03:30:05",
+  "generated_at": "2026-12-05T11:06:26",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-04",
-      "hour": 19,
-      "minute": 30,
-      "title": "Focus Nick Deocampo – Revolutions Happen Like Refrains in a Song #1",
-      "director": "Nick Deocampo (en sa présence)",
-      "description": "de Nick Deocampo (en sa présence)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ND_Private-Wars_1-mod-768x587.jpg",
-      "url": "https://laclefrevival.org/project/focus-nick-deocampo-revolutions-happen-like-refrains-in-a-song-1/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-04",
-      "hour": 20,
-      "minute": 0,
-      "title": "Chaos Cassette Club (Krach THF + Decoder + Klaus Maeck + Axel Larsen)",
-      "director": "",
-      "description": "Soirée hommage à Floris Roosen (physicien et pirate des ondes)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/Capture-decran-2026-11-12-171607-768x579.png",
-      "url": "https://laclefrevival.org/project/chaos-cassette-club-krach-thf-decoder-klaus-maeck-axel-larsen/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-05",
@@ -298,6 +276,116 @@
       "description": "de Sidney Lumet",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/network-banner-768x450.jpg",
       "url": "https://laclefrevival.org/project/network-main-basse-sur-la-television/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-16",
+      "hour": 19,
+      "minute": 30,
+      "title": "Soirée courts métrages (Sandro Aguilar et Emily Richardson)",
+      "director": "Sandro Aguilar, Emily Richardson",
+      "description": "de Sandro Aguilar, Emily Richardson",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/ER-web-16by9-20-01-16-20-768x432.jpg",
+      "url": "https://laclefrevival.org/project/soiree-courts-metrages-sandro-aguilar-et-emily-richardson/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-17",
+      "hour": 19,
+      "minute": 30,
+      "title": "Jauja",
+      "director": "Lisandro Alonso",
+      "description": "de Lisandro Alonso",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/image-768x510.jpg",
+      "url": "https://laclefrevival.org/project/jauja/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-17",
+      "hour": 20,
+      "minute": 0,
+      "title": "Magdalena Viraga – en présence d’Eva Bottega",
+      "director": "Nina Menkes",
+      "description": "de Nina Menkes",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Capture-decran-2026-11-09-a-15.00.01-768x528.png",
+      "url": "https://laclefrevival.org/project/magdalena-viraga-en-presence-deva-bottega/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-18",
+      "hour": 19,
+      "minute": 30,
+      "title": "L’heure de la libération a sonné",
+      "director": "Heinry Srour (en sa présence)",
+      "description": "d'Heinry Srour (en sa présence)",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Top_illustration-mod-768x567.jpg",
+      "url": "https://laclefrevival.org/project/lheure-de-la-liberation-a-sonne/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-18",
+      "hour": 20,
+      "minute": 0,
+      "title": "Dérives #1",
+      "director": "Akram Zaatari, Forough Farrokhzad, Christian Barani (en sa présence), Maria Kourkouta (peut-être en sa présence)",
+      "description": "d'Akram Zaatari, Forough Farrokhzad, Christian Barani (en sa présence), Maria Kourkouta (peut-être en sa présence)",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/derives-1-768x483.jpeg",
+      "url": "https://laclefrevival.org/project/derives-1/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-19",
+      "hour": 16,
+      "minute": 0,
+      "title": "Rue Cases-Nègres",
+      "director": "Euzhan Palcy",
+      "description": "d'Euzhan Palcy",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/rue-casse-negres-mod-768x622.jpg",
+      "url": "https://laclefrevival.org/project/rue-cases-negres/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-19",
+      "hour": 19,
+      "minute": 0,
+      "title": "La Grotte Chaude Cinéma Club présente : Le Clandestin",
+      "director": "Greydon Clark",
+      "description": "de Greydon Clark",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/chamignong-mod-768x430.jpg",
+      "url": "https://laclefrevival.org/project/la-grotte-chaude-cinema-club-presente-le-clandestin/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-20",
+      "hour": 16,
+      "minute": 0,
+      "title": "Farouk Beloufa",
+      "director": "",
+      "description": "",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/617503009_1336167755204209_1968992495535590302_n-768x411.jpg",
+      "url": "https://laclefrevival.org/project/farouk-beloufa/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-20",
+      "hour": 19,
+      "minute": 0,
+      "title": "Scarface",
+      "director": "Brian De Palma",
+      "description": "de Brian De Palma",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/tmdb-cCvp5Sni75agCtyJkNOMapORUQV-768x431.jpg",
+      "url": "https://laclefrevival.org/project/scarface/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-20",
+      "hour": 19,
+      "minute": 30,
+      "title": "Ky Nam Inn",
+      "director": "Leon Lê",
+      "description": "de Leon Lê",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/ky-nam-inn-05-768x416.jpg",
+      "url": "https://laclefrevival.org/project/ky-nam-inn/"
     }
   ]
 }
