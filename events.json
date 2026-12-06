@@ -1,40 +1,7 @@
 {
-  "generated_at": "2026-12-05T11:06:26",
+  "generated_at": "2026-12-06T10:46:55",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-05",
-      "hour": 18,
-      "minute": 0,
-      "title": "Focus Nick Deocampo – Revolutions Happen Like Refrains in a Song #2",
-      "director": "Nick Deocampo (en sa présence)",
-      "description": "de Nick Deocampo (en sa présence)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ND_Memories-of-old-Manila_5-mod-768x594.jpeg",
-      "url": "https://laclefrevival.org/project/focus-nick-deocampo-revolutions-happen-like-refrains-in-a-song-2/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-05",
-      "hour": 19,
-      "minute": 30,
-      "title": "3 courts-métrages de Phạm Ngọc Lân",
-      "director": "",
-      "description": "Vietnam",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/Another-city-1-768x432.jpg",
-      "url": "https://laclefrevival.org/project/3-courts-metrages/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-05",
-      "hour": 20,
-      "minute": 0,
-      "title": "Focus Nick Deocampo – Revolutions Happen Like Refrains in a Song #3",
-      "director": "Nick Deocampo (en sa présence)",
-      "description": "de Nick Deocampo (en sa présence)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ND_The-Sex-Warriors-and-the-Samurai_4-mod-768x582.jpg",
-      "url": "https://laclefrevival.org/project/focus-nick-deocampo-revolutions-happen-like-refrains-in-a-song-3/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-06",
@@ -327,8 +294,8 @@
       "hour": 20,
       "minute": 0,
       "title": "Dérives #1",
-      "director": "Akram Zaatari, Forough Farrokhzad, Christian Barani (en sa présence), Maria Kourkouta (peut-être en sa présence)",
-      "description": "d'Akram Zaatari, Forough Farrokhzad, Christian Barani (en sa présence), Maria Kourkouta (peut-être en sa présence)",
+      "director": "Akram Zaatari, Forough Farrokhzad, Christian Barani (en sa présence), Maria Kourkouta (en sa présence)",
+      "description": "d'Akram Zaatari, Forough Farrokhzad, Christian Barani (en sa présence), Maria Kourkouta (en sa présence)",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/derives-1-768x483.jpeg",
       "url": "https://laclefrevival.org/project/derives-1/"
     },
