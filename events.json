@@ -1,62 +1,7 @@
 {
-  "generated_at": "2026-12-06T10:46:55",
+  "generated_at": "2026-12-07T11:57:02",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-06",
-      "hour": 16,
-      "minute": 0,
-      "title": "Cycle Guillaume Dustan #3",
-      "director": "Guillaume Dustan",
-      "description": "de Guillaume Dustan",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/autrechose-mod-768x562.jpg",
-      "url": "https://laclefrevival.org/project/cycle-guillaume-dustan-3/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-06",
-      "hour": 16,
-      "minute": 0,
-      "title": "Mouny Berrah, « Les 2 Ecrans »",
-      "director": "",
-      "description": "écrits et entretiens sur le cinéma et la télévision",
-      "poster": "",
-      "url": "https://laclefrevival.org/project/mouny-berrah-les-2-ecrans/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-06",
-      "hour": 17,
-      "minute": 0,
-      "title": "Fatma 75",
-      "director": "Selma Baccar",
-      "description": "de Selma Baccar",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/tmdb-aoyAB9aW9RyfeIKlYSk8ZbQ73eu-768x432.jpg",
-      "url": "https://laclefrevival.org/project/fatma-75/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-06",
-      "hour": 19,
-      "minute": 0,
-      "title": "Brésil en Fête",
-      "director": "",
-      "description": "\"No Céu da Pátria Nesse Instante\" de Sandra Kogut",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/no-ceu-da-patria-nesse-instante-768x432.jpg",
-      "url": "https://laclefrevival.org/project/bresil-en-fete/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-06",
-      "hour": 20,
-      "minute": 0,
-      "title": "Perfumed With Mint",
-      "director": "Muhammad Hamdy (en sa présence)",
-      "description": "de Muhammad Hamdy (en sa présence)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/perfumedwithmint.jpg",
-      "url": "https://laclefrevival.org/project/perfumed-with-mint/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-09",
@@ -81,13 +26,35 @@
     },
     {
       "cinema_id": "laClef",
+      "date": "2026-12-10",
+      "hour": 18,
+      "minute": 30,
+      "title": "Cycle liste noire #2",
+      "director": "",
+      "description": "Le Dictionnaire amoureux du journalisme suivi d'une table ronde \"Journalistes zappés par Bolloré\"",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Dictionnaire-768x432.webp",
+      "url": "https://laclefrevival.org/project/cycle-liste-noire-2/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-10",
+      "hour": 20,
+      "minute": 0,
+      "title": "Soulèvements",
+      "director": "Thomas Lacoste",
+      "description": "de Thomas Lacoste",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Photo-1-SOULEVEMENT-Copyright-Sister-Productions-768x384.jpg",
+      "url": "https://laclefrevival.org/project/soulevements/"
+    },
+    {
+      "cinema_id": "laClef",
       "date": "2026-12-11",
       "hour": 18,
       "minute": 30,
       "title": "Zapper l’Empire : table-ronde",
       "director": "",
       "description": "Bolloré et la Françafrique : colonisation, extraction et médias",
-      "poster": "",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ZapBollore-texture-768x878.jpg",
       "url": "https://laclefrevival.org/project/zapper-lempire-table-ronde/"
     },
     {
@@ -95,7 +62,7 @@
       "date": "2026-12-11",
       "hour": 19,
       "minute": 0,
-      "title": "Liste noire #2",
+      "title": "Liste noire #3",
       "director": "Louise Hémon (en sa présence) et Émilie Rousset, Marine Atlan (en sa présence)",
       "description": "de Louise Hémon (en sa présence) et Émilie Rousset, Marine Atlan (en sa présence)",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/dernier-debat-copie.jpg",
@@ -153,7 +120,7 @@
       "title": "Comment l’extrême droite attaque le cinéma",
       "director": "",
       "description": "Table ronde",
-      "poster": "",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ZapBollore-texture-768x878.jpg",
       "url": "https://laclefrevival.org/project/comment-lextreme-droite-attaque-le-cinema/"
     },
     {
@@ -164,7 +131,7 @@
       "title": "Extrême droite et culture, histoire(s) d’une bataille culturelle",
       "director": "",
       "description": "Table-ronde",
-      "poster": "",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ZapBollore-texture-768x878.jpg",
       "url": "https://laclefrevival.org/project/extreme-droite-et-culture-histoires-dune-bataille-culturelle/"
     },
     {
@@ -177,6 +144,17 @@
       "description": "de Tatiana Mazú González, Francis Bouzas",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/TodoDocumentoDeCivilizacion4-768x432.jpg",
       "url": "https://laclefrevival.org/project/todo-documento-de-civilizacion-auspicio/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-12",
+      "hour": 20,
+      "minute": 0,
+      "title": "Table-ronde : contre-attaque des médias indépendants",
+      "director": "",
+      "description": "Quels modèles économiques ?",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ZapBollore-texture-768x878.jpg",
+      "url": "https://laclefrevival.org/project/table-roonde-contre-attaque-des-medias-independants/"
     },
     {
       "cinema_id": "laClef",
@@ -214,6 +192,17 @@
     {
       "cinema_id": "laClef",
       "date": "2026-12-13",
+      "hour": 16,
+      "minute": 30,
+      "title": "Penser des secteurs médiatiques et culturels antiracistes et décoloniaux",
+      "director": "",
+      "description": "Table-ronde",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ZapBollore-texture-768x878.jpg",
+      "url": "https://laclefrevival.org/project/table-ronde-2/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-13",
       "hour": 18,
       "minute": 0,
       "title": "Présentation de la Coopérative de Ménilmontant",
@@ -237,6 +226,17 @@
       "cinema_id": "laClef",
       "date": "2026-12-13",
       "hour": 20,
+      "minute": 0,
+      "title": "Contre-propagande",
+      "director": "",
+      "description": "Stratégies de résistance médiatique",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ZapBollore-texture-768x878.jpg",
+      "url": "https://laclefrevival.org/project/contre-propagande/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-13",
+      "hour": 20,
       "minute": 30,
       "title": "Network : Main basse sur la télévision",
       "director": "Sidney Lumet",
@@ -254,6 +254,17 @@
       "description": "de Sandro Aguilar, Emily Richardson",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/ER-web-16by9-20-01-16-20-768x432.jpg",
       "url": "https://laclefrevival.org/project/soiree-courts-metrages-sandro-aguilar-et-emily-richardson/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-16",
+      "hour": 20,
+      "minute": 0,
+      "title": "Histoire des ténèbres",
+      "director": "Anton Bialas (en sa présence)",
+      "description": "d'Anton Bialas (en sa présence)",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/IMG_0790-mod-768x325.jpg",
+      "url": "https://laclefrevival.org/project/histoire-des-tenebres/"
     },
     {
       "cinema_id": "laClef",
@@ -318,7 +329,7 @@
       "title": "La Grotte Chaude Cinéma Club présente : Le Clandestin",
       "director": "Greydon Clark",
       "description": "de Greydon Clark",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/chamignong-mod-768x430.jpg",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/LeClandestin-logo-768x684.jpg",
       "url": "https://laclefrevival.org/project/la-grotte-chaude-cinema-club-presente-le-clandestin/"
     },
     {
