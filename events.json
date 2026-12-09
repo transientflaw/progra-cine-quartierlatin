@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T13:40:23",
+  "generated_at": "2026-12-09T00:21:52",
   "source": "Sites officiels des cinémas",
   "events": [
     {
       "cinema_id": "laClef",
       "date": "2026-12-09",
       "hour": 20,
-      "minute": 30,
+      "minute": 0,
       "title": "Medium Cool",
       "director": "Haskell Wexler",
       "description": "d'Haskell Wexler",
@@ -83,7 +83,7 @@
       "cinema_id": "laClef",
       "date": "2026-12-11",
       "hour": 21,
-      "minute": 0,
+      "minute": 15,
       "title": "Zapper l’Empire : en films",
       "director": "",
       "description": "\"Trop c'est trop\" d'Elisé Sawasawa et \"Le Serpent à Bonanjo\" de Max Mbakop et Lilia Kilburn",
@@ -94,7 +94,7 @@
       "cinema_id": "laClef",
       "date": "2026-12-11",
       "hour": 21,
-      "minute": 0,
+      "minute": 30,
       "title": "Invasion Los Angeles",
       "director": "John Carpenter",
       "description": "de John Carpenter",
