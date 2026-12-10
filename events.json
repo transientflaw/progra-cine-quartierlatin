@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-12-09T15:17:40",
+  "generated_at": "2026-12-10T17:09:57",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-09",
-      "hour": 20,
-      "minute": 0,
-      "title": "Medium Cool",
-      "director": "Haskell Wexler",
-      "description": "d'Haskell Wexler",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/Capture-decran-2026-11-16-a-17.07.08-768x414.jpg",
-      "url": "https://laclefrevival.org/project/medium-cool/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-10",
