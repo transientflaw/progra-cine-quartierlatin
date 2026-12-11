@@ -1,40 +1,7 @@
 {
-  "generated_at": "2026-12-10T17:09:57",
+  "generated_at": "2026-12-11T18:35:00",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-10",
-      "hour": 18,
-      "minute": 0,
-      "title": "Cycle Liste noire #1",
-      "director": "Iris Chassaigne, Louis Séguin, François Robic (en leur présence)",
-      "description": "d'Iris Chassaigne, Louis Séguin, François Robic (en leur présence)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/1_SWAN_3_00123655-768x577.jpg",
-      "url": "https://laclefrevival.org/project/cycle-liste-noire-1/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-10",
-      "hour": 18,
-      "minute": 30,
-      "title": "Cycle liste noire #2",
-      "director": "",
-      "description": "Le Dictionnaire amoureux du journalisme suivi d'une table ronde \"Journalistes zappés par Bolloré\"",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Dictionnaire-768x432.webp",
-      "url": "https://laclefrevival.org/project/cycle-liste-noire-2/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-10",
-      "hour": 20,
-      "minute": 0,
-      "title": "Soulèvements",
-      "director": "Thomas Lacoste",
-      "description": "de Thomas Lacoste",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Photo-1-SOULEVEMENT-Copyright-Sister-Productions-768x384.jpg",
-      "url": "https://laclefrevival.org/project/soulevements/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-11",
@@ -283,8 +250,8 @@
       "hour": 19,
       "minute": 30,
       "title": "L’heure de la libération a sonné",
-      "director": "Heinry Srour (en sa présence)",
-      "description": "d'Heinry Srour (en sa présence)",
+      "director": "Heiny Srour (en sa présence)",
+      "description": "d'Heiny Srour (en sa présence)",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Top_illustration-mod-768x567.jpg",
       "url": "https://laclefrevival.org/project/lheure-de-la-liberation-a-sonne/"
     },
