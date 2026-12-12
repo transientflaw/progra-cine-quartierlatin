@@ -1,62 +1,7 @@
 {
-  "generated_at": "2026-12-11T18:35:00",
+  "generated_at": "2026-12-12T17:12:23",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-11",
-      "hour": 18,
-      "minute": 30,
-      "title": "Zapper l’Empire : table-ronde",
-      "director": "",
-      "description": "Bolloré et la Françafrique : colonisation, extraction et médias",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ZapBollore-texture-768x878.jpg",
-      "url": "https://laclefrevival.org/project/zapper-lempire-table-ronde/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-11",
-      "hour": 19,
-      "minute": 0,
-      "title": "Liste noire #3",
-      "director": "Louise Hémon (en sa présence) et Émilie Rousset, Marine Atlan (en sa présence)",
-      "description": "de Louise Hémon (en sa présence) et Émilie Rousset, Marine Atlan (en sa présence)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/dernier-debat-copie.jpg",
-      "url": "https://laclefrevival.org/project/liste-noire-2/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-11",
-      "hour": 19,
-      "minute": 30,
-      "title": "Soirée jeux – Yeast Games",
-      "director": "",
-      "description": "avec Yeast Games, collectif éditeur de jeu indépendant",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/1139018-mod-768x432.jpg",
-      "url": "https://laclefrevival.org/project/soiree-jeux-yeast-games/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-11",
-      "hour": 21,
-      "minute": 15,
-      "title": "Zapper l’Empire : en films",
-      "director": "",
-      "description": "\"Trop c'est trop\" d'Elisé Sawasawa et \"Le Serpent à Bonanjo\" de Max Mbakop et Lilia Kilburn",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/c-le-serpent-a-bonanjo-5-max-mbakop-lilia-kilburn-cinema-nyanga-njangi-1244x700-1-768x432.jpg",
-      "url": "https://laclefrevival.org/project/zapper-lempire-en-films/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-11",
-      "hour": 21,
-      "minute": 30,
-      "title": "Invasion Los Angeles",
-      "director": "John Carpenter",
-      "description": "de John Carpenter",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/InvasionLA1-768x509.jpg",
-      "url": "https://laclefrevival.org/project/invasion-los-angeles/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-12",
