@@ -1,73 +1,7 @@
 {
-  "generated_at": "2026-12-12T17:12:23",
+  "generated_at": "2026-12-13T16:24:39",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-12",
-      "hour": 14,
-      "minute": 0,
-      "title": "Niña mamá",
-      "director": "Andrea Testa (en sa présence, en visio)",
-      "description": "d'Andrea Testa (en sa présence, en visio)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/NM_STILL01-768x436.jpg",
-      "url": "https://laclefrevival.org/project/nina-mama/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-12",
-      "hour": 16,
-      "minute": 0,
-      "title": "Comment l’extrême droite attaque le cinéma",
-      "director": "",
-      "description": "Table ronde",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ZapBollore-texture-768x878.jpg",
-      "url": "https://laclefrevival.org/project/comment-lextreme-droite-attaque-le-cinema/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-12",
-      "hour": 18,
-      "minute": 0,
-      "title": "Extrême droite et culture, histoire(s) d’une bataille culturelle",
-      "director": "",
-      "description": "Table-ronde",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ZapBollore-texture-768x878.jpg",
-      "url": "https://laclefrevival.org/project/extreme-droite-et-culture-histoires-dune-bataille-culturelle/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-12",
-      "hour": 18,
-      "minute": 0,
-      "title": "Todo documento de civilización + Auspicio",
-      "director": "Tatiana Mazú González, Francis Bouzas",
-      "description": "de Tatiana Mazú González, Francis Bouzas",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/TodoDocumentoDeCivilizacion4-768x432.jpg",
-      "url": "https://laclefrevival.org/project/todo-documento-de-civilizacion-auspicio/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-12",
-      "hour": 20,
-      "minute": 0,
-      "title": "Table-ronde : contre-attaque des médias indépendants",
-      "director": "",
-      "description": "Quels modèles économiques ?",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/ZapBollore-texture-768x878.jpg",
-      "url": "https://laclefrevival.org/project/table-roonde-contre-attaque-des-medias-independants/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-12",
-      "hour": 21,
-      "minute": 0,
-      "title": "Quand le FN censurait René Vautier pour cacher les tortures de Jean-Marie Le Pen en Algérie",
-      "director": "",
-      "description": "\"A propose de...l'autre détail\" de René Vautier",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/11/B7261875E9E6477A826EDE4C1EB029DF.jpg",
-      "url": "https://laclefrevival.org/project/quand-le-fn-censurait-rene-vautier-pour-cacher-les-tortures-de-jean-marie-le-pen-en-algerie/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-13",
@@ -265,6 +199,28 @@
       "description": "de Leon Lê",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/ky-nam-inn-05-768x416.jpg",
       "url": "https://laclefrevival.org/project/ky-nam-inn/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-23",
+      "hour": 19,
+      "minute": 45,
+      "title": "Dragons",
+      "director": "Chris Sanders et Dean DeBlois",
+      "description": "de Chris Sanders et Dean DeBlois",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/tmdb-59vDC1BuEQvti24OMr0ZvtAK6R1-768x432.jpg",
+      "url": "https://laclefrevival.org/project/dragons/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-23",
+      "hour": 20,
+      "minute": 0,
+      "title": "Le petit dinosaure et la vallée des merveilles",
+      "director": "Don Bluth",
+      "description": "de Don Bluth",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/tmdb-sXfQGa7juaTpZ5IF17Xa6hI53nx-768x432.jpg",
+      "url": "https://laclefrevival.org/project/le-petit-dinosaure-et-la-vallee-des-merveilles/"
     }
   ]
 }
