@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-16T13:45:08",
+  "generated_at": "2026-12-17T08:47:40",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-16",
-      "hour": 19,
-      "minute": 30,
-      "title": "Soirée courts métrages (Sandro Aguilar et Emily Richardson)",
-      "director": "Sandro Aguilar, Emily Richardson",
-      "description": "de Sandro Aguilar, Emily Richardson",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/ER-web-16by9-20-01-16-20-768x432.jpg",
-      "url": "https://laclefrevival.org/project/soiree-courts-metrages-sandro-aguilar-et-emily-richardson/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-16",
-      "hour": 20,
-      "minute": 0,
-      "title": "Histoire des ténèbres",
-      "director": "Anton Bialas (en sa présence)",
-      "description": "d'Anton Bialas (en sa présence)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/IMG_0790-mod-768x325.jpg",
-      "url": "https://laclefrevival.org/project/histoire-des-tenebres/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-17",
