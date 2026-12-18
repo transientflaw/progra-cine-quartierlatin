@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-17T08:47:40",
+  "generated_at": "2026-12-18T08:40:35",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-17",
-      "hour": 19,
-      "minute": 30,
-      "title": "Jauja",
-      "director": "Lisandro Alonso",
-      "description": "de Lisandro Alonso",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/image-768x510.jpg",
-      "url": "https://laclefrevival.org/project/jauja/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-17",
-      "hour": 20,
-      "minute": 0,
-      "title": "Magdalena Viraga – en présence d’Eva Bottega",
-      "director": "Nina Menkes",
-      "description": "de Nina Menkes",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Capture-decran-2026-11-09-a-15.00.01-768x528.png",
-      "url": "https://laclefrevival.org/project/magdalena-viraga-en-presence-deva-bottega/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-18",
@@ -122,6 +100,39 @@
       "description": "de Don Bluth",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/tmdb-sXfQGa7juaTpZ5IF17Xa6hI53nx-768x432.jpg",
       "url": "https://laclefrevival.org/project/le-petit-dinosaure-et-la-vallee-des-merveilles/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-27",
+      "hour": 16,
+      "minute": 0,
+      "title": "Histoire de fantômes chinois – The Tsui Hark Animation",
+      "director": "Andrew Chen Wei-Wen",
+      "description": "d'Andrew Chen Wei-Wen",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/achineseghoststory_spectrum-768x384.jpg",
+      "url": "https://laclefrevival.org/project/histoire-de-fantomes-chinois-the-tsui-hark-animation/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-27",
+      "hour": 19,
+      "minute": 0,
+      "title": "We are making a film about Mark Fisher (reprise)",
+      "director": "",
+      "description": "",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/09/MF-7-4k-768x432.png",
+      "url": "https://laclefrevival.org/project/we-are-making-a-film-about-mark-fisher-reprise/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-30",
+      "hour": 20,
+      "minute": 0,
+      "title": "Un pays qui se tient sage (reprise)",
+      "director": "David Dufresne",
+      "description": "de David Dufresne",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/10/3_BOUT-PORTANTc-Le-Bureau-Jour2fete-2020-768x432.jpg",
+      "url": "https://laclefrevival.org/project/un-pays-qui-se-tient-sage-reprise/"
     }
   ]
 }
