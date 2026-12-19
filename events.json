@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-18T08:40:35",
+  "generated_at": "2026-12-19T08:21:39",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-18",
-      "hour": 19,
-      "minute": 30,
-      "title": "L’heure de la libération a sonné",
-      "director": "Heiny Srour (en sa présence)",
-      "description": "d'Heiny Srour (en sa présence)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Top_illustration-mod-768x567.jpg",
-      "url": "https://laclefrevival.org/project/lheure-de-la-liberation-a-sonne/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-18",
-      "hour": 20,
-      "minute": 0,
-      "title": "Dérives #1",
-      "director": "Akram Zaatari, Forough Farrokhzad, Christian Barani (en sa présence), Maria Kourkouta (en sa présence)",
-      "description": "d'Akram Zaatari, Forough Farrokhzad, Christian Barani (en sa présence), Maria Kourkouta (en sa présence)",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/derives-1-768x483.jpeg",
-      "url": "https://laclefrevival.org/project/derives-1/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-19",
@@ -100,6 +78,17 @@
       "description": "de Don Bluth",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/tmdb-sXfQGa7juaTpZ5IF17Xa6hI53nx-768x432.jpg",
       "url": "https://laclefrevival.org/project/le-petit-dinosaure-et-la-vallee-des-merveilles/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2026-12-26",
+      "hour": 20,
+      "minute": 0,
+      "title": "Emitaï (reprise)",
+      "director": "Ousmane Sembène",
+      "description": "d’Ousmane Sembène",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-16-at-09.51.51-768x463.jpeg",
+      "url": "https://laclefrevival.org/project/emitai-reprise/"
     },
     {
       "cinema_id": "laClef",
