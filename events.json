@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-19T08:21:39",
+  "generated_at": "2026-12-20T08:37:26",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-19",
-      "hour": 16,
-      "minute": 0,
-      "title": "Rue Cases-Nègres",
-      "director": "Euzhan Palcy",
-      "description": "d'Euzhan Palcy",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/rue-casse-negres-mod-768x622.jpg",
-      "url": "https://laclefrevival.org/project/rue-cases-negres/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-19",
-      "hour": 19,
-      "minute": 0,
-      "title": "La Grotte Chaude Cinéma Club présente : Le Clandestin",
-      "director": "Greydon Clark",
-      "description": "de Greydon Clark",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/LeClandestin-logo-768x684.jpg",
-      "url": "https://laclefrevival.org/project/la-grotte-chaude-cinema-club-presente-le-clandestin/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-20",
