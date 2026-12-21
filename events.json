@@ -1,40 +1,7 @@
 {
-  "generated_at": "2026-12-20T08:37:26",
+  "generated_at": "2026-12-21T09:23:46",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-20",
-      "hour": 16,
-      "minute": 0,
-      "title": "Farouk Beloufa",
-      "director": "",
-      "description": "",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/617503009_1336167755204209_1968992495535590302_n-768x411.jpg",
-      "url": "https://laclefrevival.org/project/farouk-beloufa/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-20",
-      "hour": 19,
-      "minute": 0,
-      "title": "Scarface",
-      "director": "Brian De Palma",
-      "description": "de Brian De Palma",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/tmdb-cCvp5Sni75agCtyJkNOMapORUQV-768x431.jpg",
-      "url": "https://laclefrevival.org/project/scarface/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-20",
-      "hour": 19,
-      "minute": 30,
-      "title": "Ky Nam Inn",
-      "director": "Leon Lê",
-      "description": "de Leon Lê",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/ky-nam-inn-05-768x416.jpg",
-      "url": "https://laclefrevival.org/project/ky-nam-inn/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-23",
