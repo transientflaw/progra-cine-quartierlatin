@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-23T09:03:56",
+  "generated_at": "2026-12-24T09:10:30",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-23",
-      "hour": 19,
-      "minute": 45,
-      "title": "Dragons",
-      "director": "Chris Sanders et Dean DeBlois",
-      "description": "de Chris Sanders et Dean DeBlois",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/tmdb-59vDC1BuEQvti24OMr0ZvtAK6R1-768x432.jpg",
-      "url": "https://laclefrevival.org/project/dragons/"
-    },
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-23",
-      "hour": 20,
-      "minute": 0,
-      "title": "Le petit dinosaure et la vallée des merveilles",
-      "director": "Don Bluth",
-      "description": "de Don Bluth",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/tmdb-sXfQGa7juaTpZ5IF17Xa6hI53nx-768x432.jpg",
-      "url": "https://laclefrevival.org/project/le-petit-dinosaure-et-la-vallee-des-merveilles/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-26",
