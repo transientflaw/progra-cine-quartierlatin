@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-12-26T08:57:58",
+  "generated_at": "2026-12-27T09:12:40",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-26",
-      "hour": 20,
-      "minute": 0,
-      "title": "Emitaï (reprise)",
-      "director": "Ousmane Sembène",
-      "description": "d’Ousmane Sembène",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-16-at-09.51.51-768x463.jpeg",
-      "url": "https://laclefrevival.org/project/emitai-reprise/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2026-12-27",
