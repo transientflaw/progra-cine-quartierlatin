@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:12:09",
+  "generated_at": "2026-12-29T09:57:53",
   "source": "Sites officiels des cinémas",
   "events": [
     {
@@ -12,6 +12,28 @@
       "description": "de David Dufresne",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/10/3_BOUT-PORTANTc-Le-Bureau-Jour2fete-2020-768x432.jpg",
       "url": "https://laclefrevival.org/project/un-pays-qui-se-tient-sage-reprise/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-03",
+      "hour": 16,
+      "minute": 0,
+      "title": "Les aventures du prince Ahmed",
+      "director": "Lotte Reiniger",
+      "description": "de Lotte Reiniger",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/1920px-Lotte_Reiniger_Prinz_Achmed_002-mod-768x505.jpg",
+      "url": "https://laclefrevival.org/project/les-aventures-du-prince-ahmed/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-03",
+      "hour": 19,
+      "minute": 0,
+      "title": "Soulèvements (reprise)",
+      "director": "Thomas Lacoste",
+      "description": "de Thomas Lacoste",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Photo-1-SOULEVEMENT-Copyright-Sister-Productions-768x384.jpg",
+      "url": "https://laclefrevival.org/project/soulevements-reprise/"
     }
   ]
 }
