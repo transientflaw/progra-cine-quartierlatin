@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:57:45",
+  "generated_at": "2026-12-29T21:02:37",
   "source": "L'Officiel des spectacles (offi.fr)",
   "cinemas": [
     {
@@ -1843,7 +1843,7 @@
       "lang": "VO",
       "director": "Don Siegel",
       "year": "1971",
-      "poster": ""
+      "poster": "https://files.offi.fr/evenement/21714/images/200/9b8680b9095c5013e8cbe6b93e9e90db.png"
     },
     {
       "cinema_id": "filmotheque",
@@ -1934,7 +1934,7 @@
       "lang": "VO",
       "director": "Sergio Leone",
       "year": "1965",
-      "poster": ""
+      "poster": "https://files.offi.fr/evenement/9935/images/200/29d87f42c50c36ac0434c0e3c77cc84f.png"
     },
     {
       "cinema_id": "filmotheque",
@@ -2467,7 +2467,7 @@
       "lang": "VO",
       "director": "Clint Eastwood",
       "year": "2008",
-      "poster": "https://files.offi.fr/evenement/31696/images/200/1225874170630.jpeg"
+      "poster": "https://files.offi.fr/evenement/31696/images/200/f36c6c88bab3eba23daaf06953f02e01.jpg"
     },
     {
       "cinema_id": "filmotheque",
@@ -2493,7 +2493,7 @@
       "lang": "VO",
       "director": "Clint Eastwood",
       "year": "2004",
-      "poster": "https://files.offi.fr/evenement/17566/images/200/1231432366289.jpg"
+      "poster": "https://files.offi.fr/evenement/17566/images/200/002412112406e6c5ecd20ae7566c7e5f.jpg"
     },
     {
       "cinema_id": "filmotheque",
@@ -3182,7 +3182,7 @@
       "lang": "VO",
       "director": "Clint Eastwood",
       "year": "2004",
-      "poster": "https://files.offi.fr/evenement/17566/images/200/1231432366289.jpg"
+      "poster": "https://files.offi.fr/evenement/17566/images/200/002412112406e6c5ecd20ae7566c7e5f.jpg"
     },
     {
       "cinema_id": "reflet",
@@ -3806,7 +3806,7 @@
       "lang": "VO",
       "director": "Don Siegel",
       "year": "1971",
-      "poster": ""
+      "poster": "https://files.offi.fr/evenement/21714/images/200/9b8680b9095c5013e8cbe6b93e9e90db.png"
     },
     {
       "cinema_id": "reflet",
@@ -3949,7 +3949,7 @@
       "lang": "VO",
       "director": "Clint Eastwood",
       "year": "2004",
-      "poster": "https://files.offi.fr/evenement/17566/images/200/1231432366289.jpg"
+      "poster": "https://files.offi.fr/evenement/17566/images/200/002412112406e6c5ecd20ae7566c7e5f.jpg"
     },
     {
       "cinema_id": "reflet",
@@ -4248,7 +4248,7 @@
       "lang": "VO",
       "director": "Don Siegel",
       "year": "1971",
-      "poster": ""
+      "poster": "https://files.offi.fr/evenement/21714/images/200/9b8680b9095c5013e8cbe6b93e9e90db.png"
     },
     {
       "cinema_id": "reflet",
@@ -9513,7 +9513,7 @@
       "lang": "VO",
       "director": "Sergio Leone",
       "year": "1965",
-      "poster": ""
+      "poster": "https://files.offi.fr/evenement/9935/images/200/29d87f42c50c36ac0434c0e3c77cc84f.png"
     },
     {
       "cinema_id": "christine",
@@ -9903,7 +9903,7 @@
       "lang": "VO",
       "director": "Sergio Leone",
       "year": "1965",
-      "poster": ""
+      "poster": "https://files.offi.fr/evenement/9935/images/200/29d87f42c50c36ac0434c0e3c77cc84f.png"
     },
     {
       "cinema_id": "christine",
@@ -35799,7 +35799,7 @@
       "lang": "VO",
       "director": "Clint Eastwood",
       "year": "2004",
-      "poster": "https://files.offi.fr/evenement/17566/images/200/1231432366289.jpg"
+      "poster": "https://files.offi.fr/evenement/17566/images/200/002412112406e6c5ecd20ae7566c7e5f.jpg"
     },
     {
       "cinema_id": "macMahon",
