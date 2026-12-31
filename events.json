@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-12-30T09:50:31",
+  "generated_at": "2026-12-31T09:48:37",
   "source": "Sites officiels des cinémas",
   "events": [
-    {
-      "cinema_id": "laClef",
-      "date": "2026-12-30",
-      "hour": 20,
-      "minute": 0,
-      "title": "Un pays qui se tient sage (reprise)",
-      "director": "David Dufresne",
-      "description": "de David Dufresne",
-      "poster": "https://laclefrevival.org/wp-content/uploads/2026/10/3_BOUT-PORTANTc-Le-Bureau-Jour2fete-2020-768x432.jpg",
-      "url": "https://laclefrevival.org/project/un-pays-qui-se-tient-sage-reprise/"
-    },
     {
       "cinema_id": "laClef",
       "date": "2027-01-03",
@@ -34,6 +23,105 @@
       "description": "de Thomas Lacoste",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Photo-1-SOULEVEMENT-Copyright-Sister-Productions-768x384.jpg",
       "url": "https://laclefrevival.org/project/soulevements-reprise/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-06",
+      "hour": 19,
+      "minute": 30,
+      "title": "Les révoltés de l’an 2000",
+      "director": "Narciso Ibáñez Serrador",
+      "description": "de Narciso Ibáñez Serrador",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/REVOLTESDEL_AN2000_LES_02_1ad392f0-2149-4e1a-82e4-45c35abab43d.avif",
+      "url": "https://laclefrevival.org/project/les-revoltes-de-lan-2000/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-06",
+      "hour": 20,
+      "minute": 0,
+      "title": "Los Traidores (Les Traîtres)",
+      "director": "Raymundo Gleyzer",
+      "description": "de Raymundo Gleyzer",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/LOSTRAIDORES_10-768x574.jpg",
+      "url": "https://laclefrevival.org/project/los-traidores-les-traitres/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-07",
+      "hour": 18,
+      "minute": 30,
+      "title": "Lancement des éditions Malja",
+      "director": "",
+      "description": "présentation du livre et introduction au film",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/05-mod-768x534.jpg",
+      "url": "https://laclefrevival.org/project/lancement-des-editions-malja/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-07",
+      "hour": 20,
+      "minute": 0,
+      "title": "Al Ahwar (Les Marais)",
+      "director": "Kassem Hawal",
+      "description": "de Kassem Hawal",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Still5-mod-768x576.jpg",
+      "url": "https://laclefrevival.org/project/al-ahwar-les-marais/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-08",
+      "hour": 20,
+      "minute": 0,
+      "title": "Chroniques algériennes",
+      "director": "Zak Kezdi (en sa présence)",
+      "description": "de Zak Kezdi (en sa présence)",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/STILLS_2-1-768x322.jpg",
+      "url": "https://laclefrevival.org/project/chroniques-algeriennes-3/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-09",
+      "hour": 16,
+      "minute": 30,
+      "title": "Lo demás es ruido",
+      "director": "Nicolás Pereda (en sa présence)",
+      "description": "de Nicolás Pereda (en sa présence)",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/tmdb-sIkAgTajjOdZIBG5obvwcPIxRvY-768x432.jpg",
+      "url": "https://laclefrevival.org/project/lo-demas-es-ruido/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-10",
+      "hour": 16,
+      "minute": 0,
+      "title": "Cycle Guillaume Dustan #4",
+      "director": "Guillaume Dustan",
+      "description": "de Guillaume Dustan",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/rates1-768x576.jpg",
+      "url": "https://laclefrevival.org/project/cycle-guillaume-dustan-4/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-10",
+      "hour": 17,
+      "minute": 0,
+      "title": "Ils ont rejoint le Front",
+      "director": "Jean Asselmeyer (en sa présence)",
+      "description": "de Jean Asselmeyer (en sa présence)",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/tmdb-vJvQIuMtzdIV4FhWRLxIcj7WZ9r-768x432.jpg",
+      "url": "https://laclefrevival.org/project/ils-ont-rejoint-le-front/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-10",
+      "hour": 20,
+      "minute": 0,
+      "title": "Deux Vies Pour l’Algérie Et Tous Les Damnés De La Terre",
+      "director": "Sandrine-Malika Charlemagne et Jean Asselmeyer (en sa présence)",
+      "description": "de Sandrine-Malika Charlemagne et Jean Asselmeyer (en sa présence)",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/tmdb-n6brcXo6n6ORZoi4YMkboxLoyCU-768x432.jpg",
+      "url": "https://laclefrevival.org/project/deux-vies-pour-lalgerie-et-tous-les-damnes-de-la-terre/"
     }
   ]
 }
