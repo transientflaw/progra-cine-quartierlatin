@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:06:29",
+  "generated_at": "2027-01-02T09:31:51",
   "source": "Sites officiels des cinémas",
   "events": [
     {
@@ -23,6 +23,17 @@
       "description": "de Thomas Lacoste",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Photo-1-SOULEVEMENT-Copyright-Sister-Productions-768x384.jpg",
       "url": "https://laclefrevival.org/project/soulevements-reprise/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-03",
+      "hour": 20,
+      "minute": 30,
+      "title": "Soy Cuba : en solidarité avec Cuba et contre l’impérialisme étasunien",
+      "director": "Mikhail Kalatozov",
+      "description": "de Mikhail Kalatozov",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-18-02-14-Soy-Cuba-1964.png",
+      "url": "https://laclefrevival.org/project/soy-cuba-en-solidarite-avec-cuba-et-contre-limperialisme-etasunien/"
     },
     {
       "cinema_id": "laClef",
@@ -89,6 +100,17 @@
       "description": "de Nicolás Pereda (en sa présence)",
       "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/tmdb-sIkAgTajjOdZIBG5obvwcPIxRvY-768x432.jpg",
       "url": "https://laclefrevival.org/project/lo-demas-es-ruido/"
+    },
+    {
+      "cinema_id": "laClef",
+      "date": "2027-01-09",
+      "hour": 20,
+      "minute": 0,
+      "title": "Les films à mains levées : films d’ateliers",
+      "director": "",
+      "description": "",
+      "poster": "https://laclefrevival.org/wp-content/uploads/2026/12/Capture-decran-2026-12-15-a-16.34.46.png",
+      "url": "https://laclefrevival.org/project/les-films-a-mains-levees-films-dateliers/"
     },
     {
       "cinema_id": "laClef",
